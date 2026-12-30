@@ -1,0 +1,58 @@
+@startuml
+title VOIDer version 1 - four application roles
+left to right direction
+skinparam shadowing false
+skinparam packageStyle rectangle
+actor Viewer
+actor "Volunteer\n(prospective / approved)" as Volunteer
+actor "Team-assigned admin" as TeamAdmin
+actor Admin
+
+rectangle "VOIDer - web and Android / shared backend" {
+  usecase "FR-01\nView queue information" as Queue
+  usecase "FR-02\nSearch equipment; view\navailability and pickup" as Search
+  usecase "FR-03\nRegister as volunteer" as Register
+  usecase "FR-04\nLog in" as Login
+  usecase "FR-05\nSubmit / replace queue vote" as Vote
+  usecase "FR-06\nCalculate recent\nvolunteer poll" as Poll
+  usecase "FR-07\nPublish / replace / clear\nofficial queue status" as Official
+  usecase "FR-08\nManage equipment listings" as Equipment
+  usecase "FR-09\nManage accounts, approvals,\nroles and application data" as Manage
+}
+
+Viewer -- Queue
+Viewer -- Search
+Volunteer -- Register
+Volunteer -- Login
+Volunteer -- Vote
+TeamAdmin -- Login
+TeamAdmin -- Official
+TeamAdmin -- Equipment
+Admin -- Manage
+
+Volunteer --|> Viewer
+TeamAdmin --|> Viewer
+Admin --|> TeamAdmin
+Queue ..> Poll : <<include>>
+
+note right of Vote
+  Login and admin approval required.
+  One current vote per volunteer/location.
+end note
+note right of Poll
+  Busy / Moderate / Not busy counts.
+  Votes expire at 30 minutes, using server time.
+end note
+note right of Official
+  Overrides poll until replaced or cleared.
+  Separate volunteer poll stays visible.
+end note
+legend bottom
+  Solid association: actor participates in action.
+  Hollow triangle: inherits the target actor's actions.
+  Dashed include: required sub-behaviour.
+  Viewer inheritance grants public actions, not an account role.
+  Source: docs/requirements/functional-and-non-functional.md (FR-01 to FR-09).
+  Reasoned: UML presentation of agreed version 1 requirements, 2026-12-12.
+endlegend
+@enduml

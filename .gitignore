@@ -1,0 +1,33 @@
+# Local credentials and machine configuration
+.env
+.env.*
+!.env.example
+*.local
+local.properties
+application-local.properties
+.brain-cache/
+# Build output and IDE state
+.gradle/
+.idea/
+.classpath
+.project
+.settings/
+build/
+target/
+out/
+*.class
+*.apk
+*.aab
+*.war
+*.log
+# Signing material and local data
+*.jks
+*.keystore
+*.pem
+*.key
+transfer-local/
+# Python and OS files
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

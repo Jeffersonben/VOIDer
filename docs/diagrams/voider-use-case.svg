@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1370" viewBox="0 0 1120 1370" role="img" aria-labelledby="title desc">
+<title id="title">VOIDer version 1 use case diagram</title>
+<desc id="desc">Four actors and nine use cases. Volunteer and team-assigned admin inherit public viewer actions. Admin inherits team-assigned admin actions. Viewing queue information includes calculating the recent volunteer poll. Lecturer features are deferred.</desc>
+<rect width="1120" height="1370" fill="white"/>
+<text x="560" y="30" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#203247">VOIDer: version 1 use case diagram</text>
+<rect x="330" y="75" width="765" height="1125" fill="white" stroke="#203247" stroke-width="2"/>
+<text x="355" y="100" text-anchor="start" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#203247">VOIDer - web and Android / shared backend</text>
+<polyline points="208,188 390,165" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,210 390,290" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,473 390,435" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,485 390,555" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,498 390,675" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,803 292,803 292,555 390,555" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,815 390,840" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,831 390,960" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="208,1093 390,1110" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,418 170,326" fill="none" stroke="#203247" stroke-width="2"/>
+<polygon points="170,310 160,329 180,329" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="132,803 55,803 55,188 115,188" fill="none" stroke="#203247" stroke-width="2"/>
+<polygon points="131,188 112,178 112,198" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="170,1038 170,949" fill="none" stroke="#203247" stroke-width="2"/>
+<polygon points="170,933 160,952 180,952" fill="white" stroke="#203247" stroke-width="2"/>
+<g id="FR-01">
+<ellipse cx="570" cy="165" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="136" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-01</text>
+<text x="570" y="172" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203247">View queue information</text>
+</g>
+<g id="FR-02">
+<ellipse cx="570" cy="290" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="261" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-02</text>
+<text x="570" y="288" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Search equipment; view</text>
+<text x="570" y="313" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">availability and pickup</text>
+</g>
+<g id="FR-03">
+<ellipse cx="570" cy="435" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="406" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-03</text>
+<text x="570" y="442" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203247">Register as volunteer</text>
+</g>
+<g id="FR-04">
+<ellipse cx="570" cy="555" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="526" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-04</text>
+<text x="570" y="562" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203247">Log in</text>
+</g>
+<g id="FR-05">
+<ellipse cx="570" cy="675" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="646" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-05</text>
+<text x="570" y="673" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Submit / replace</text>
+<text x="570" y="698" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">queue vote</text>
+</g>
+<g id="FR-06">
+<ellipse cx="930" cy="165" rx="145" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="930" y="136" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-06</text>
+<text x="930" y="163" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Calculate recent</text>
+<text x="930" y="188" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">volunteer poll</text>
+</g>
+<g id="FR-07">
+<ellipse cx="570" cy="840" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="811" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-07</text>
+<text x="570" y="838" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Publish / replace / clear</text>
+<text x="570" y="863" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">official queue status</text>
+</g>
+<g id="FR-08">
+<ellipse cx="570" cy="960" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="931" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-08</text>
+<text x="570" y="958" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Manage equipment</text>
+<text x="570" y="983" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">listings</text>
+</g>
+<g id="FR-09">
+<ellipse cx="570" cy="1110" rx="180" ry="54" fill="#eef5fc" stroke="#203247" stroke-width="2"/>
+<text x="570" y="1081" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#495c70">FR-09</text>
+<text x="570" y="1108" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">Manage accounts, approvals,</text>
+<text x="570" y="1133" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="20" font-weight="400" fill="#203247">roles and application data</text>
+</g>
+<polyline points="750,165 783,165" fill="none" stroke="#203247" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="774,159 784,165 774,171" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="769" y="240" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#495c70">&lt;&lt;include&gt;&gt;</text>
+<polyline points="769,222 769,177" fill="none" stroke="#495c70" stroke-width="1"/>
+<g id="actor-viewer">
+<ellipse cx="170" cy="150" rx="17" ry="17" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="170,167 170,222" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="132,188 208,188" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,222 141,259" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,222 199,259" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="170" y="283" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203247">Viewer</text>
+</g>
+<g id="actor-volunteer">
+<ellipse cx="170" cy="435" rx="17" ry="17" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="170,452 170,507" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="132,473 208,473" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,507 141,544" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,507 199,544" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="170" y="568" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203247">Volunteer</text>
+<text x="170" y="593" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203247">prospective / approved</text>
+</g>
+<g id="actor-team-admin">
+<ellipse cx="170" cy="765" rx="17" ry="17" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="170,782 170,837" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="132,803 208,803" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,837 141,874" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,837 199,874" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="170" y="898" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203247">Team-assigned</text>
+<text x="170" y="923" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="400" fill="#203247">admin</text>
+</g>
+<g id="actor-admin">
+<ellipse cx="170" cy="1055" rx="17" ry="17" fill="white" stroke="#203247" stroke-width="2"/>
+<polyline points="170,1072 170,1127" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="132,1093 208,1093" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,1127 141,1164" fill="none" stroke="#203247" stroke-width="2"/>
+<polyline points="170,1127 199,1164" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="170" y="1188" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#203247">Admin</text>
+</g>
+<text x="930" y="271" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Counts: Busy / Moderate /</text>
+<text x="930" y="295" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Not busy. Votes expire</text>
+<text x="930" y="319" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">at exactly 30 minutes.</text>
+<text x="930" y="423" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Registration creates</text>
+<text x="930" y="447" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">a pending account.</text>
+<text x="930" y="653" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Voting requires login</text>
+<text x="930" y="677" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">and admin approval.</text>
+<text x="930" y="821" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Official status persists</text>
+<text x="930" y="845" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">until replaced or cleared.</text>
+<text x="930" y="869" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Volunteer poll stays visible.</text>
+<text x="930" y="1093" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">Admin-only account</text>
+<text x="930" y="1117" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="17" font-weight="400" fill="#495c70">and role management.</text>
+<polyline points="70,1240 125,1240" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="145" y="1240" text-anchor="start" dominant-baseline="central" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#203247">Solid line: actor participates in a use case</text>
+<polyline points="70,1275 110,1275" fill="none" stroke="#203247" stroke-width="2"/>
+<polygon points="128,1275 109,1265 109,1285" fill="white" stroke="#203247" stroke-width="2"/>
+<text x="145" y="1275" text-anchor="start" dominant-baseline="central" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#203247">Hollow triangle: inherits the target role’s actions</text>
+<polyline points="70,1310 125,1310" fill="none" stroke="#203247" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="115,1304 125,1310 115,1316" fill="none" stroke="#203247" stroke-width="2"/>
+<text x="145" y="1310" text-anchor="start" dominant-baseline="central" font-family="Arial, sans-serif" font-size="18" font-weight="400" fill="#203247">Include: required sub-behaviour; inheritance does not assign account roles</text>
+<text x="560" y="1350" text-anchor="middle" dominant-baseline="central" font-family="Arial, sans-serif" font-size="16" font-weight="400" fill="#495c70">Source: agreed FR-01 to FR-09. Reasoned UML presentation. 2026-12-12.</text>
+</svg>
